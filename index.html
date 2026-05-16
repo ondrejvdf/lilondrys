@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Moderní webová prezentace Praha 2030 ukazuje, jak může chytrá mobilita zrychlit MHD, zklidnit ulice a snížit emise.">
+  <meta name="keywords" content="chytrá mobilita, Praha 2030, MHD, cyklistika, udržitelná doprava, webové technologie">
+  <meta name="author" content="Student Webové technologie">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b6b66">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:title" content="Praha 2030 | Chytrá městská mobilita">
+  <meta property="og:description" content="Interaktivní prezentace o dostupné, čisté a propojené dopravě ve městě.">
+  <meta property="og:image" content="assets/img/smart-mobility-hero.webp">
+  <meta property="og:url" content="https://uzivatel.github.io/praha-2030-mobilita/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Praha 2030 | Chytrá městská mobilita">
+  <meta name="twitter:description" content="Vanilla HTML, CSS a JavaScript prezentace s optimalizací, SEO a přístupností.">
+  <meta name="twitter:image" content="assets/img/smart-mobility-hero.webp">
+  <link rel="canonical" href="https://uzivatel.github.io/praha-2030-mobilita/">
+  <link rel="preload" as="image" href="assets/img/smart-mobility-hero.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b6b66'/%3E%3Cpath fill='%23f8d56b' d='M18 40h28v6H18zM21 18h22a5 5 0 0 1 5 5v11H16V23a5 5 0 0 1 5-5Zm3 7v5h16v-5H24Z'/%3E%3Ccircle cx='23' cy='48' r='4' fill='%23fff'/%3E%3Ccircle cx='41' cy='48' r='4' fill='%23fff'/%3E%3C/svg%3E">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Praha 2030: Chytrá městská mobilita",
+      "url": "https://uzivatel.github.io/praha-2030-mobilita/",
+      "inLanguage": "cs-CZ",
+      "description": "Studentská webová prezentace o chytré a udržitelné mobilitě v Praze.",
+      "author": {
+        "@type": "Person",
+        "name": "Student Webové technologie"
+      }
+    }
+  </script>
+  <title>Praha 2030 | Chytrá městská mobilita</title>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+  <header class="site-header" data-header>
+    <nav class="nav" aria-label="Hlavní navigace">
+      <a class="brand" href="#top" aria-label="Praha 2030 domů">
+        <span class="brand__mark" aria-hidden="true">P30</span>
+        <span class="brand__text">Praha 2030</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+        <span class="sr-only">Otevřít navigaci</span>
+        <span aria-hidden="true"></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu" data-nav-menu>
+        <li><a href="#vize">Vize</a></li>
+        <li><a href="#reseni">Řešení</a></li>
+        <li><a href="#data">Data</a></li>
+        <li><a href="#pristupnost">Přístupnost</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="obsah">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/img/smart-mobility-hero-small.webp" type="image/webp">
+        <img src="assets/img/smart-mobility-hero.png" width="1717" height="916" alt="Ilustrace moderní Prahy s tramvaji, cyklisty, elektrickými autobusy a zelenými ulicemi" fetchpriority="high">
+      </picture>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Studentský projekt Webové technologie</p>
+        <h1 id="hero-title">Praha 2030</h1>
+        <p class="hero__lead">Chytrá městská mobilita, která propojuje MHD, kola, pěší trasy a data do jedné srozumitelné cesty městem.</p>
+        <div class="hero__actions" aria-label="Hlavní akce">
+          <a class="button button--primary" href="#reseni">Prozkoumat řešení</a>
+          <a class="button button--ghost" href="#data">Zobrazit data</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--intro" id="vize" aria-labelledby="vision-title">
+      <div class="section__inner intro-grid">
+        <div>
+          <p class="eyebrow">Vize projektu</p>
+          <h2 id="vision-title">Město, kde je nejrychlejší cesta často ta nejčistší.</h2>
+        </div>
+        <p>Prezentace ukazuje návrh digitální vrstvy pro městskou dopravu. Cílem není nahradit MHD aplikaci, ale ukázat, jak se dají informace o vytížení, přestupech, cyklotrasách a dostupnosti spojit do přehledného webu.</p>
+      </div>
+    </section>
+
+    <section class="section" id="reseni" aria-labelledby="solutions-title">
+      <div class="section__inner">
+        <div class="section__heading">
+          <p class="eyebrow">Navrhované řešení</p>
+          <h2 id="solutions-title">Tři vrstvy chytré mobility</h2>
+          <p>Web kombinuje srozumitelný obsah, interaktivní prvky a jasnou vizuální hierarchii. Každá karta popisuje jednu vrstvu systému.</p>
+        </div>
+
+        <div class="cards">
+          <article class="info-card">
+            <div class="info-card__icon" aria-hidden="true">01</div>
+            <h3>Předvídatelná MHD</h3>
+            <p>Uživatel vidí doporučený přestup, vytížení linek a návrhy méně přeplněných tras bez složitého proklikávání.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-card__icon" aria-hidden="true">02</div>
+            <h3>Bezpečné mikrotrasy</h3>
+            <p>Pro poslední kilometr cesta nabízí pěší a cyklo varianty s ohledem na světla, křižovatky a dostupné stojany.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-card__icon" aria-hidden="true">03</div>
+            <h3>Data pro město</h3>
+            <p>Anonymizované trendy pomáhají plánovat intervaly, sdílená kola a dopravní opatření tam, kde mají největší dopad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--split" id="data" aria-labelledby="data-title">
+      <div class="section__inner split-grid">
+        <div>
+          <p class="eyebrow">Interaktivní dashboard</p>
+          <h2 id="data-title">Modelový dopad na každodenní dojíždění</h2>
+          <p>Vyber typ cesty a zjisti, jak se mění odhad úspory času, emisí a počtu přestupů. Data jsou ilustrační, ale ukazují práci s Vanilla JavaScriptem a přístupným stavem.</p>
+          <div class="mode-switch" role="tablist" aria-label="Typ cesty">
+            <button class="mode-switch__button is-active" type="button" role="tab" aria-selected="true" data-route="metro">Metro + pěšky</button>
+            <button class="mode-switch__button" type="button" role="tab" aria-selected="false" data-route="tram">Tramvaj + kolo</button>
+            <button class="mode-switch__button" type="button" role="tab" aria-selected="false" data-route="bus">Elektrobus</button>
+          </div>
+        </div>
+
+        <aside class="metric-panel" aria-label="Modelové ukázatele">
+          <div class="metric">
+            <span class="metric__value" data-metric="time">18</span>
+            <span class="metric__label">minut úspory týdně</span>
+          </div>
+          <div class="metric">
+            <span class="metric__value" data-metric="co2">2.4</span>
+            <span class="metric__label">kg CO2 méně za týden</span>
+          </div>
+          <div class="metric">
+            <span class="metric__value" data-metric="comfort">86</span>
+            <span class="metric__label">index komfortu</span>
+          </div>
+          <p class="metric-panel__note" aria-live="polite" data-route-summary>Nejvhodnější pro krátké centrum-městské trasy s rychlým přestupem.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="journey-title">
+      <div class="section__inner">
+        <div class="section__heading">
+          <p class="eyebrow">Uživatelská cesta</p>
+          <h2 id="journey-title">Od plánu k reálné cestě</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>Zadej cíl</h3>
+            <p>Aplikace rovnou porovná MHD, pěší trasu, kolo a kombinované varianty.</p>
+          </li>
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>Vyber prioritu</h3>
+            <p>Čas, emise, počet přestupů nebo bezbariérovost rozhodnou o pořadí návrhu.</p>
+          </li>
+          <li>
+            <span aria-hidden="true"></span>
+            <h3>Reaguj na změnu</h3>
+            <p>Při zpoždění se zobrazí alternativa, která respektuje aktuální polohu uživatele.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--access" id="pristupnost" aria-labelledby="access-title">
+      <div class="section__inner access-grid">
+        <div>
+          <p class="eyebrow">Přístupnost a UX</p>
+          <h2 id="access-title">Návrh počítá s klávesnicí, kontrastem i čtečkami.</h2>
+          <p>Komponenty používají sémantické HTML prvky, viditelný focus stav, skip link, ARIA atributy jen tam, kde doplňují nativní chování, a respektují nastavení omezení animací.</p>
+        </div>
+        <div class="checklist" aria-label="Kontrolní seznam přístupnosti">
+          <button class="accordion" type="button" aria-expanded="false">Kontrast barev</button>
+          <div class="accordion__panel">
+            <p>Text má vysoký kontrast vůči pozadí, hlavní akce používají tmavý text na světlém akcentu.</p>
+          </div>
+          <button class="accordion" type="button" aria-expanded="false">Ovládání klávesnicí</button>
+          <div class="accordion__panel">
+            <p>Navigace, přepínače a formulář jsou dostupné přes Tab, Enter i Space.</p>
+          </div>
+          <button class="accordion" type="button" aria-expanded="false">Srozumitelná struktura</button>
+          <div class="accordion__panel">
+            <p>Nadpisy jdou v logickém pořadí a landmarky pomáhají rychle skákat mezi částmi webu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kontakt" aria-labelledby="contact-title">
+      <div class="section__inner contact-grid">
+        <div>
+          <p class="eyebrow">Zapojení veřejnosti</p>
+          <h2 id="contact-title">Návrhni vlastní zlepšení trasy</h2>
+          <p>Formulář slouží jako ukázka validace ve Vanilla JavaScriptu. Data se nikam neodesílají, pouze se zobrazí přístupná stavová zpráva.</p>
+        </div>
+        <form class="feedback-form" novalidate data-feedback-form>
+          <div class="field">
+            <label for="name">Jméno</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <small class="field__error" id="name-error"></small>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <small class="field__error" id="email-error"></small>
+          </div>
+          <div class="field">
+            <label for="idea">Nápad</label>
+            <textarea id="idea" name="idea" rows="5" required minlength="12"></textarea>
+            <small class="field__error" id="idea-error"></small>
+          </div>
+          <button class="button button--primary" type="submit">Odeslat návrh</button>
+          <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>&copy; 2026 Praha 2030. Studentská prezentace pro předmět Webové technologie.</p>
+      <a href="#top">Zpět nahoru</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
