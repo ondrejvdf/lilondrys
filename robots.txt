@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://uzivatel.github.io/praha-2030-mobilita/sitemap.xml
